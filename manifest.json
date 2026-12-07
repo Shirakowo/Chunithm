@@ -1,0 +1,12 @@
+{
+  "name": "Chunithm",
+  "description": "Chunithm-NET Extension",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "chuni.html"
+  },
+  "host_permissions": [
+    "https://chunithm-net-eng.com/*"
+  ]
+}
